@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Clicker - 每21分钟自动点击",
+  "version": "1.0.0",
+  "description": "在目标位置每21分钟自动单击一次",
+  "permissions": ["storage", "activeTab", "scripting", "alarms"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Auto Clicker"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
